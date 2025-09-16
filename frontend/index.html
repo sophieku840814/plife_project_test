@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>極簡任務工具</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>極簡任務工具</h1>
+
+<div class="task-section">
+  <h2>Inbox (靈感資料庫)</h2>
+  <input type="text" id="inboxInput" placeholder="新增靈感...">
+  <button onclick="addInboxTask()">加入</button>
+  <ul id="inboxList"></ul>
+</div>
+
+<div class="task-section">
+  <h2>Today (每日任務，最多 3)</h2>
+  <input type="text" id="todayInput" placeholder="新增今日任務...">
+  <button onclick="addTodayTask()">加入</button>
+  <ul id="todayList"></ul>
+</div>
+
+<div class="task-section">
+  <h2>Done</h2>
+  <ul id="doneList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
